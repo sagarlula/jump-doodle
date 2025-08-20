@@ -38,7 +38,7 @@ int main()
                         if (event->is<sf::Event::Closed>())
                                 app.close();
 
-                                if (const auto *keyPressed = event->getIf<sf::Event::KeyPressed>())
+                        if (const auto *keyPressed = event->getIf<sf::Event::KeyPressed>())
                         {
                                 if (keyPressed->scancode == sf::Keyboard::Scancode::Right)
                                         x += 50;
